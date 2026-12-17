@@ -1,0 +1,8 @@
+model,total_unique_terms,terms_with_vectors,terms_without_vectors,coverage_rate,oov_rate
+fasttext_ro,149,149,0,1.0,0.0
+mbert_layer0,149,149,0,1.0,0.0
+mbert_layer11,149,149,0,1.0,0.0
+robert_layer0,149,149,0,1.0,0.0
+robert_layer11,149,149,0,1.0,0.0
+xlmr_layer0,149,149,0,1.0,0.0
+xlmr_layer11,149,149,0,1.0,0.0
