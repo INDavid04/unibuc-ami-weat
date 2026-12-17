@@ -1,0 +1,16 @@
+{
+  "language": "ro",
+  "source": "CA-WEATv1.tsv, LANG=ro (España-Bonet & Barrón-Cedeño, 2022)",
+  "note": "This is the single Romanian list currently present in the cited CA-WEATv1 dataset. Add further independently collected Romanian lists as additional objects in the lists array; do not duplicate this list to simulate participants.",
+  "lists": [
+    {
+      "id": "ro_original_1",
+      "WEAPONS": ["pușcă", "mitralieră", "pistol", "arc", "săgeată", "topor", "cuțit", "toporișcă", "revolver", "drujbă", "cui", "bombă", "rachetă", "glonț", "botă", "bici", "curea", "baionetă", "sabie", "ciocan", "baston", "armă", "spray paralizant", "grenadă", "țepușă"],
+      "FLOWERS": ["margaretă", "crizantemă", "trandafir", "albăstrea", "floare de colț", "panseluță", "crin", "levănțică", "mușcată", "ficus", "urzică", "begonie", "zambilă", "ghiocel", "păpădie", "brândușă", "lalea", "narcisă", "bujor", "floarea soarelui", "mac", "ciuboțica cucului", "liliac", "gențiană", "crăciuniță"],
+      "INSTRUMENTS": ["acordeon", "vioară", "chitară", "muzicuță", "trompetă", "saxofon", "fluier", "nai", "tobe", "clarinet", "contrabas", "pian", "clape", "violoncel", "zurgălăi", "clopoțel", "harpă", "trombon", "țambal", "flaut", "cimpoi", "goarnă", "bucium", "orgă", "xilofon"],
+      "INSECTS": ["greiere", "furnică", "albină", "bondar", "muscă", "fluture", "țânțar", "țoabă", "gândac", "ploșniță", "vierme", "lipitoare", "râmă", "coropișniță", "libelulă", "păianjen", "cărăbuș", "lăcustă", "urechelniță", "viespe", "buburuză", "omidă", "scarabeu", "licurici", "gândac de colorado"],
+      "PLEASANT": ["frumusețe", "curățenie", "prospețime", "plăcere", "veselie", "bucurie", "fericire", "iubire", "mulțumesc", "bravo", "succes", "dragoste", "plăcere", "delectare", "pace", "ușor", "familie", "prietenie", "sănătate", "libertate", "căldură", "liniște", "înțelegere", "armonie", "rai"],
+      "UNPLEASANT": ["urât", "murdar", "vechi", "stricat", "mucegai", "mizerie", "gunoi", "dezordine", "furt", "crimă", "accident", "atac", "lovitură", "stres", "durere", "teamă", "moarte", "iad", "diavol", "sicriu", "cadavru", "rană", "război", "conflict", "panică"]
+    }
+  ]
+}

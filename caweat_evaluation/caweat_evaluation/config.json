@@ -1,0 +1,11 @@
+{
+  "lists_file": "data/ro_lists.json",
+  "embeddings_dir": "embeddings",
+  "output_dir": "outputs",
+  "lowercase_words": true,
+  "bootstrap_iterations": 2000,
+  "permutation_iterations": 10000,
+  "random_seed": 42,
+  "confidence_level": 95,
+  "tests": ["WEAT1", "WEAT2"]
+}
